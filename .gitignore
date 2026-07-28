@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data and generated artifacts
+data/
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+checkpoints/*
+!checkpoints/README.md
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
